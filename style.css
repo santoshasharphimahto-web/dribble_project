@@ -1,0 +1,610 @@
+
+@font-face {
+    font-family: Mona_sans;
+    src: url(./Arimo\,Mona_Sans\,Roboto\,Roboto_Serif\,Work_Sans.zip);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+html,body{
+
+
+
+    width: 100%;
+    height: 100%;
+    
+}
+
+#main{
+    width: 100%;
+    height: 100%;
+    /* background-color: red; */
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 120px;
+    width: 100%;
+    /* background-color: blue; */
+    padding: 2vw;
+
+
+
+}
+#nav-part1{
+    width: 30%;
+    /* background-color: aqua; */
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+
+
+}
+#nav-part1 h2{
+
+
+    font-size: 20px;
+font-weight: 500;
+font-family: "WF Visual Sans";
+text-transform: capitalize;
+}
+
+#nav-part2 button{
+
+    padding: 1vw 2vw; 
+    border-radius:25px ;
+     color: white;
+    font-size: 1vw;
+    text-transform: capitalize;
+    background-color: black;
+    border: none;
+    font-family: "WF Visual Sans";
+
+
+}
+#nav-part2 button:nth-child(1){
+
+
+    background-color: transparent;
+    color: black;
+
+
+}
+#nav-part2{
+    width: 30%;
+    /* background-color: yellow; */
+    display: flex;
+    justify-content: flex-end;
+    gap: 7px;
+   
+
+
+}
+
+nav img{
+
+    width: 9%;
+    /* height: 100%; */
+    object-fit: cover;
+    
+}
+
+
+#container{
+
+   width: 100%;
+    height: calc(100% - 120px);
+    /* background-color: blue; */
+    padding: 1.5vw;
+    
+
+}
+
+#container h3{
+
+    margin-top: 2vw;
+    background-color: rgb(201, 195, 108);
+    width: fit-content;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%);
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-family: "WF Visual Sans";
+    font-size: 1.1vw;
+    
+
+
+}
+
+#container h1{
+    /* background-color: green; */
+    text-align: center;
+    margin-top: 2vw;
+    font-size: 3.9vw;
+    font-family: "WF Visual Sans";
+    font-weight: 400;
+    /* text-transform: none; */
+}
+
+#container h4{
+         text-align: center;
+    margin-top: 2vw;
+    font-size: 1.2vw;
+    font-family: "WF Visual Sans";
+    font-weight: 400;
+
+
+
+}
+
+#container button{
+
+    
+
+      padding: 1vw 2vw; 
+    border-radius:25px ;
+     color: white;
+    font-size: 1vw;
+    text-transform: capitalize;
+    background-color: rgba(0, 0, 0, 0.762);
+    border: none;
+    font-family: "WF Visual Sans";
+      position: relative;
+    left: 50%;
+    transform: translate(-50%);
+    margin-top: 2vw;
+
+
+
+}
+
+#scroller{
+    width: 100%;
+    height: 48% ;
+    /* background-color:crimson; */
+    margin-top: 1%;
+    white-space: nowrap;
+    /* overflow: auto; */
+    overflow-x: auto;
+    overflow-y: hidden;
+    
+    position: relative;
+  
+
+
+
+    
+}
+#scroller::-webkit-scrollbar{
+
+    display: none;
+}
+.imgcontainer{
+    /* display: flex;
+    justify-content: space-between; */
+
+    
+       display: inline-block;               
+    width: 100%;
+    height: 90%;
+    /* background-color: blue; */
+    margin-top: 20px;
+    animation-name: animi;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+
+
+}
+.imgcontainer .bx-img{
+    display: inline-block;
+
+
+    width: 20%;
+    height: 100%;
+    /* background-color: orange; */
+    margin-right: 4vw;
+    border-radius: 30px;
+    overflow: hidden;
+
+}
+
+.imgcontainer .bx-img img{
+    display: inline-block;
+
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.imgcontainer .bx-img video{
+    overflow: hidden;
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+@keyframes animi {
+    from{   
+
+        transform: translateX(0%);
+    }
+    to{
+
+
+        transform: translateX(-100%);
+    }
+    
+}
+
+
+#page2{
+    width: 100%;
+    height: 100%;
+    /* background-color: crimson;       */
+    padding: 1.3vw;
+
+}
+
+#page2 h1{
+
+    /* background-color: red; */
+    font-size: 2.7vw;
+    font-weight: 100;
+    text-align: center;
+    font-family: "WF Visual Sans";
+    padding: 1.3vw;
+    
+
+
+    
+}
+
+#page2 #conatiner{
+
+  width: 100%;
+  height: 165vh;
+  /* height: fit-content; */
+  /* background-color: green; */
+  padding: 3vw 1vw 1vw 4vw;
+  /* gap: 2vw; */
+
+
+}  
+#page2 #conatiner .elem{
+
+    width: 400px;        
+    height: 400px;
+    /* background-color: crimson; */
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    display: inline-block;
+    margin-right: 2.6vw;
+    margin-bottom: 2vw;
+    /* gap: 2vw; */
+
+
+}
+.elem img{
+
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* border-radius: 10px; */
+}
+.elem video{
+
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* border-radius: 10px; */
+}
+
+.elem .bottom{
+    position: absolute;
+    bottom: -40%;
+    
+
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(transparent,rgba(0, 0, 0, 0.819));
+    transition: all linear 0.3s;
+    display: flex;
+    justify-content: space-between;
+    padding: 1vw 1vw ;
+    align-items: end;
+
+
+
+    
+}
+.elem .bottom h2{
+
+    width: 60%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: white;
+
+}
+.elem .bottom i{
+
+
+    background-color: white;
+    color: black;
+    padding: 10px;
+    border-radius: 50%;
+    font-size: large;
+    font-weight: 700;
+}
+
+
+
+
+
+.elem:hover .bottom{
+
+
+    bottom: 0%;
+        /* box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.988); */
+}
+.elem:hover{
+       box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.845); 
+       transform: scale(1.1);
+
+
+}
+
+.page3{
+    width: 100%;
+    height: 80%;
+    /* background-color: crimson;     */
+}
+#page4{
+
+    width: 100%;
+    height: 100%;
+    background-color: #FFFFFF;
+      padding: 1.9vw 4vw 1.9vw 4vw;
+
+}
+#page4 #contaier    {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+    width: 100%;
+    height: 45%;
+    background-color: #FAF9FB;
+    border-radius: 10px;
+    
+}
+
+
+
+#con-lef img{
+
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    /* margin-left: 10px; */
+    border-radius: 50%;
+    
+
+
+}
+
+#con-lef h2{
+
+    font-size: 1.6vw;
+    margin-top: 1.2vw;
+
+    font-family:"Mona_snas";
+}
+#con-lef p{
+    font-size: 1.1vw;
+        margin-top: 0.5vw;
+
+}
+#con-lef button{
+   padding: 0.5vw 1.3vw; 
+    border-radius:25px ;
+     color: white;
+    font-size: 1vw;
+    text-transform: capitalize;
+    background-color: black;
+    border: none;
+    font-family: "WF Visual Sans";
+    margin-top: 20px;
+
+
+
+    
+}
+#con-lef{
+
+    width: 30%;
+    height: 90%;
+    /* background-color: rgb(192, 255, 211); */
+        padding: 2vw 0 0 1vw;
+        
+}
+
+
+
+
+#con-right{
+    display: flex;
+    flex-wrap: nowrap;
+
+    /* justify-content: ;sp */
+    align-items: center;
+    gap: 20px;
+
+    width: 70%;
+    height: 90%;
+    /* background-color: gray; */
+    overflow: auto;
+    overflow-x: auto;
+    overflow-y: hidden  ;
+    /* padding: ; */
+
+}
+#con-right::-webkit-scrollbar{
+
+    display: none;
+}
+
+
+#con-right .container{
+
+    flex-shrink: 0;
+    width: 40%;
+    height: 100%;
+    /* background-color: rgba(153, 205, 50, 0.91); */
+    padding: 1vw;
+}
+#con-right .container .upper-part img{
+
+  width: 100%;
+  height: 70%;
+  /* background-color: rgba(137, 43, 226, 0.532); */
+  border-radius: 10px;
+  object-fit: cover;
+
+
+}
+.lower-part{
+    display: flex;
+    padding: 1vw;
+
+
+
+
+}
+.lower-part2 h3{
+    font-family: "Mono-Sans";
+    font-size: 1.1vw;
+   
+}
+.lower-part2 h4{
+
+     margin-top: 0.5vw;
+     font-size: larger;
+     font-size: 18px;
+     opacity: 0.5;
+}
+
+#sa{
+  
+
+   padding: 0.5vw 1.3vw; 
+    border-radius:25px ;
+     color: rgb(11, 11, 11);
+    font-size: 1vw;
+    text-transform: capitalize;
+    background-color: rgba(0, 0, 0, 0.333);
+    border: none;
+    font-family: "WF Visual Sans";
+    font-variant-ligatures: normal;
+    margin-top: 3vw;
+    /* left: 50%; */
+    margin-left: 45%;
+    font-weight: 800;
+    
+}
+#extrainfo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+width: 100%;
+height:6vw;
+/* background-color: gray; */
+margin-top: 6vw;
+
+
+
+}
+
+#extrainfo img{
+
+width: 10%;
+/* height: 170px; */
+object-fit: cover;
+object-position: center;
+
+
+
+}
+#txt-con{
+    display: flex;
+    gap: 70px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#txt-con h3{
+      font-size: 1.1vw;
+}
+
+#icon-div i{
+    margin-left: 10px;
+    font-size: 2vw;
+}
+
+#lastsec{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+width: 100%;
+height:6vw;
+/* background-color: gray; */
+margin-top: 6vw;
+
+
+}
+#lastsec1{
+
+    display: flex;
+    gap: 30px;
+}
+#lastsec1 h3{
+
+
+
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.1vw;
+    font-weight: 400;
+    opacity: 0.5;
+}
+#lastsec2{
+
+    display: flex;
+    gap: 30px;
+}
+#lastsec2 h3{
+
+
+
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.1vw;
+    font-weight: 400;
+    opacity: 0.5;
+}
